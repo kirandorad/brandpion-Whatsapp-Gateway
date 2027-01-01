@@ -91,6 +91,7 @@
     "whatsapp-rust-bridge": "0.5.5",
     "wa-sticker-formatter": {
       "sharp": "$sharp"
+      "build": "next build --webpack"
     }
   }
 }
