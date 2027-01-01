@@ -87,11 +87,11 @@
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   },
-  "overrides": {
+"overrides": {
     "whatsapp-rust-bridge": "0.5.5",
     "wa-sticker-formatter": {
       "sharp": "$sharp"
-      "build": "next build --webpack"
+-     "build": "next build --webpack"
     }
   }
 }
