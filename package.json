@@ -90,7 +90,7 @@
 "overrides": {
     "whatsapp-rust-bridge": "0.5.5",
     "wa-sticker-formatter": {
-      "sharp": "$sharp"
+      "sharp": "$sharp",
 -     "build": "next build --webpack"
     }
   }
